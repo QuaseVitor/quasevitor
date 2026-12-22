@@ -1,4 +1,6 @@
-#J. Vitor Vieira
+<h1 align="left">João Vitor</h1>
+<h3 align="left">Computer Science Graduate</h3>
+
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" />
