@@ -1,20 +1,26 @@
 # J. Vitor Vieira
-
-
-
-![Python](https://img.shields.io/badge/python-%233C78C4.svg?style=flat-square&logo=python&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pse_vitor)
-
-📚Bacharel em Ciência da Computação <br>🏫Universidade Paulista UNIP<br>💻Projetos de Portiflólio<br>
-# GitHub
-![](https://github-readme-stats.vercel.app/api?username=QuaseVitor&theme=gotham&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=QuaseVitor&theme=gotham&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=QuaseVitor&theme=gotham&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<div data-importer="techs" align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="40" alt="visualstudio logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
+</div>
 
 ###
-![](https://github-contributor-stats.vercel.app/api?username=QuaseVitor&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://visitcount.itsvg.in/api?id=QuaseVitor&icon=2&color=8)](https://visitcount.itsvg.in)
+<div data-importer="stats" align="left">
+  <img src="https://raw.githubusercontent.com/QuaseVitor/QuaseVitor/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=radical&hide_border=true&order=2" height="150" alt="languages graph"  />
+  <img src="https://raw.githubusercontent.com/QuaseVitor/QuaseVitor/stats-output/stats.svg?hide_title=false&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=true&theme=radical&locale=en&hide_border=true&order=1" height="100" alt="stats graph"  />
+  <img src="https://raw.githubusercontent.com/QuaseVitor/QuaseVitor/activity-graph-output/activity-graph.svg?radius=16&theme=redical&area=true&order=5" height="300" alt="activity-graph graph"  />
+</div>
 
+###
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/QuaseVitor/QuaseVitor/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/QuaseVitor/QuaseVitor/pacman-output/galaga-contribution-graph.svg?game=galaga">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/QuaseVitor/QuaseVitor/pacman-output/galaga-contribution-graph.svg?game=galaga">
+</picture>
+
+###
