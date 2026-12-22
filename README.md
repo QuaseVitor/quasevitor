@@ -6,7 +6,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pse_vitor)
 
-📚Estudante de Ciência da Computação <br>🏫Universidade Paulista UNIP<br>💻Projetos de Portiflólio<br>
+📚Bacharel em Ciência da Computação <br>🏫Universidade Paulista UNIP<br>💻Projetos de Portiflólio<br>
 # GitHub
 ![](https://github-readme-stats.vercel.app/api?username=QuaseVitor&theme=gotham&hide_border=true&include_all_commits=true&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=QuaseVitor&theme=gotham&hide_border=true)<br/>
