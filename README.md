@@ -20,8 +20,7 @@
 
 ## 📈 Atividade no GitHub
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=QuaseVitor&theme=redical&area=true" width="100%" alt="Gráfico de atividade" />
-
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=QuaseVitor&theme=dracula&area=true" width="100%" alt="Gráfico de atividade" />
 ---
 
 ## 👾 Contribuições
